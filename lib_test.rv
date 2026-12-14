@@ -60,3 +60,10 @@ fun test_in_range() {
     bad.in_range("age", 200, 1, 120)
     assert_false(bad.is_valid())
 }
+
+fun test_lengths_count_characters() {
+    let v = Validator.new()
+    v.min_len("name", "Zoë", 3)
+    v.max_len("name", "日本語", 3)
+    assert_true(v.is_valid())
+}
