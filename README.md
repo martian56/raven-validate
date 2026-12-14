@@ -10,7 +10,7 @@ No dependencies.
 
 ```toml
 [dependencies]
-"github.com/martian56/raven-validate" = "v0.4.0"
+"github.com/martian56/raven-validate" = "v0.5.0"
 ```
 
 ## Usage
